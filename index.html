@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JUBIL DREAM SHOP</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0b0b0b;
+    color:white;
+}
+
+header{
+    background:black;
+    text-align:center;
+    padding:40px 20px;
+    border-bottom:2px solid #222;
+}
+
+.logo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#111;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:2px solid gold;
+    font-size:26px;
+    font-weight:bold;
+    color:gold;
+}
+
+header h1{
+    margin-top:20px;
+    font-size:42px;
+    letter-spacing:2px;
+}
+
+header p{
+    color:#bbb;
+}
+
+.gallery{
+    padding:40px 20px;
+}
+
+.gallery h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.photo{
+    background:#1a1a1a;
+    border-radius:16px;
+    padding:30px;
+    text-align:center;
+    border:1px solid #333;
+    min-height:180px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+}
+
+.photo span{
+    font-size:50px;
+}
+
+.order{
+    background:#111;
+    padding:40px 20px;
+}
+
+.order h2{
+    text-align:center;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+input, textarea, select{
+    width:100%;
+    padding:14px;
+    margin-top:12px;
+    border:none;
+    border-radius:10px;
+    background:#1d1d1d;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:bold;
+    background:gold;
+    color:black;
+    cursor:pointer;
+}
+
+.payment{
+    text-align:center;
+    padding:35px 20px;
+    background:#0f0f0f;
+}
+
+.payment-box{
+    display:inline-block;
+    padding:20px 30px;
+    border-radius:15px;
+    background:#1b1b1b;
+    border:1px solid #333;
+}
+
+.contact{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 24px;
+    border-radius:30px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#777;
+    border-top:1px solid #222;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+JD
+</div>
+
+<h1>JUBIL DREAM SHOP</h1>
+
+<p>Chocolate • Mini Car • Mini Bike • Dream Tea</p>
+
+</header>
+
+<section class="gallery">
+
+<h2>Product Gallery</h2>
+
+<div class="gallery-grid">
+
+<div class="photo">
+<span>🍫</span>
+<h3>Chocolate</h3>
+</div>
+
+<div class="photo">
+<span>🏎</span>
+<h3>Mini Car</h3>
+</div>
+
+<div class="photo">
+<span>🏍</span>
+<h3>Mini Bike</h3>
+</div>
+
+<div class="photo">
+<span>☕</span>
+<h3>Dream Tea</h3>
+</div>
+
+</div>
+</section>
+
+<section class="order">
+
+<h2>Online Order</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<textarea placeholder="Delivery Address"></textarea>
+
+<select>
+<option>Chocolate</option>
+<option>Mini Car</option>
+<option>Mini Bike</option>
+<option>Dream Tea</option>
+</select>
+
+<input type="number" placeholder="Quantity">
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</section>
+
+<section class="payment">
+
+<h2>bKash Payment</h2>
+
+<div class="payment-box">
+<h3>Send Money</h3>
+<p style="font-size:28px;color:gold;">01635101022</p>
+</div>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact</h2>
+
+<p>📞 01400321805</p>
+
+<a class="btn" href="https://www.facebook.com/share/1Gw2Rf8WM7/?mibextid=wwXIfr">
+Visit Facebook
+</a>
+
+</section>
+
+<footer>
+© 2026 JUBIL DREAM SHOP
+</footer>
+
+</body>
+</html>
